@@ -1,20 +1,4 @@
 {
-  "72336042": {
-    "key": "72336042",
-    "title": "BEYBLADE X 戰鬥陀螺 CX-19 鱷魚裂甲 隨機強化組",
-    "url": "https://shop.funbox.com.tw/products/bb08062",
-    "price": 350.0,
-    "in_stock": false,
-    "first_seen": "2026-10-22T10:27:58.142281+00:00"
-  },
-  "71618748": {
-    "key": "71618748",
-    "title": "BEYBLADE X 戰鬥陀螺 CX-00 新世紀福音戰士改造組",
-    "url": "https://shop.funbox.com.tw/products/bb08568",
-    "price": 1395.0,
-    "in_stock": false,
-    "first_seen": "2026-10-22T10:27:58.142281+00:00"
-  },
   "70318599": {
     "key": "70318599",
     "title": "BEYBLADE X 戰鬥陀螺 UX-20 榮耀武神LF",
@@ -46,6 +30,14 @@
     "price": 1995.0,
     "in_stock": true,
     "first_seen": "2026-10-22T10:27:58.142281+00:00"
+  },
+  "66047422": {
+    "key": "66047422",
+    "title": "BEYBLADE X 戰鬥陀螺 CX-15 邪神狂怒",
+    "url": "https://shop.funbox.com.tw/products/bb09727",
+    "price": 350.0,
+    "in_stock": false,
+    "first_seen": "2026-12-03T19:32:32.765457+00:00"
   },
   "61709210": {
     "key": "61709210",
