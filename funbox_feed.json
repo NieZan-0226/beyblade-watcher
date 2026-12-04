@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-03T19:32:33.028718+00:00",
+  "updated_at": "2026-12-04T09:58:26.671826+00:00",
   "source": "Funbox",
-  "count": 7,
+  "count": 8,
   "products": [
     {
-      "id": "66047422",
-      "title": "BEYBLADE X 戰鬥陀螺 CX-15 邪神狂怒",
-      "url": "https://shop.funbox.com.tw/products/bb09727",
-      "price": 350.0,
+      "id": "66047421",
+      "title": "BEYBLADE X 戰鬥陀螺 CX-14 騎士堡壘",
+      "url": "https://shop.funbox.com.tw/products/bb09726",
+      "price": 495.0,
       "in_stock": false,
       "status": "new",
-      "first_seen": "2026-12-03T19:32:32.765457+00:00"
+      "first_seen": "2026-12-04T09:58:26.615557+00:00"
     },
     {
       "id": "69274378",
@@ -65,6 +65,15 @@
       "in_stock": false,
       "status": "normal",
       "first_seen": "2026-11-23T07:49:52.087051+00:00"
+    },
+    {
+      "id": "66047422",
+      "title": "BEYBLADE X 戰鬥陀螺 CX-15 邪神狂怒",
+      "url": "https://shop.funbox.com.tw/products/bb09727",
+      "price": 350.0,
+      "in_stock": false,
+      "status": "normal",
+      "first_seen": "2026-12-03T19:32:32.765457+00:00"
     }
   ]
 }
