@@ -48,8 +48,8 @@
     "first_seen": "2026-06-22T06:32:24.270953+00:00"
   },
   "__watcher_meta__": {
-    "consecutive_failures": 7,
-    "last_failure_at": "2026-12-06T00:26:48.128517+00:00",
+    "consecutive_failures": 8,
+    "last_failure_at": "2026-12-06T07:59:45.151551+00:00",
     "last_error": "商品頁可連線，但解析不到任何商品"
   }
 }
