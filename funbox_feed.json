@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T04:33:15.168140+00:00",
+  "updated_at": "2026-12-08T15:50:14.745301+00:00",
   "source": "Funbox",
-  "count": 8,
+  "count": 6,
   "products": [
     {
       "id": "69274378",
@@ -29,24 +29,6 @@
       "in_stock": true,
       "status": "normal",
       "first_seen": "2026-10-22T10:27:58.142281+00:00"
-    },
-    {
-      "id": "70318599",
-      "title": "BEYBLADE X 戰鬥陀螺 UX-20 榮耀武神LF",
-      "url": "https://shop.funbox.com.tw/products/bb09613",
-      "price": 595.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-11-23T07:49:52.087051+00:00"
-    },
-    {
-      "id": "70318594",
-      "title": "BEYBLADE X 戰鬥陀螺 BX-50 天堂日輪 隨機強化組",
-      "url": "https://shop.funbox.com.tw/products/bb08417",
-      "price": 350.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-11-23T07:49:52.087051+00:00"
     },
     {
       "id": "66047422",
