@@ -1,30 +1,73 @@
 {
-  "updated_at": "2026-12-09T13:28:50.773025+00:00",
+  "updated_at": "2026-12-10T04:33:25.042740+00:00",
   "source": "Funbox + Toys\"R\"Us Taiwan + 誠品線上 + 森森文具玩具 + 孩子玩伴 + MOMO 墊腳石 + MOMO Funbox",
-  "count": 41,
+  "count": 47,
   "products": [
     {
-      "id": "funbox:50617607",
-      "title": "BEYBLADE X 戰鬥陀螺 UX-09 武士星劍 豪華組",
-      "url": "https://shop.funbox.com.tw/products/bb93953",
-      "price": 650.0,
+      "id": "funbox:67587462",
+      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 BX-00 限定軸心組 白銀版",
+      "url": "https://shop.funbox.com.tw/products/bbpr08919",
+      "price": 999999.0,
       "in_stock": false,
       "status": "new",
-      "first_seen": "2026-12-09T13:21:54.677719+00:00",
-      "source_id": "50617607",
+      "first_seen": "2026-12-10T04:26:25.565079+00:00",
+      "source_id": "67587462",
       "source": "Funbox"
     },
     {
-      "id": "sensen:beyblade-x-bx-52-luster-dragoon-6-60lc",
-      "title": "10月新品【BEYBLADE X】戰鬥陀螺X BX-52 輝耀龍騎 6-60LC 左旋強攻啟動組",
-      "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-52-luster-dragoon-6-60lc",
-      "price": 495.0,
+      "id": "funbox:69274375",
+      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 CX-00 海怪扭擺S3-70O 金屬塗裝：藍",
+      "url": "https://shop.funbox.com.tw/products/bbpr07733",
+      "price": 999999.0,
       "in_stock": false,
       "status": "new",
-      "first_seen": "2026-12-09T13:22:29.911427+00:00",
-      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcyMjU5MzM0LzE3ODk0ODMxMDJfOTZlM2I3MzY2NGM1NzkyMzU5MmEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=6612b52ce2bf2d64",
-      "source_id": "beyblade-x-bx-52-luster-dragoon-6-60lc",
-      "source": "森森文具玩具"
+      "first_seen": "2026-12-10T04:26:25.565079+00:00",
+      "source_id": "69274375",
+      "source": "Funbox"
+    },
+    {
+      "id": "funbox:69274376",
+      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 CX-00 雄鹿戰角B2-60D 金屬塗裝：橘",
+      "url": "https://shop.funbox.com.tw/products/bbpr07736",
+      "price": 999999.0,
+      "in_stock": false,
+      "status": "new",
+      "first_seen": "2026-12-10T04:26:25.565079+00:00",
+      "source_id": "69274376",
+      "source": "Funbox"
+    },
+    {
+      "id": "funbox:69274374",
+      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 CX-00 黃蜂要塞R7-60T 金屬塗裝：黃",
+      "url": "https://shop.funbox.com.tw/products/bbpr07730",
+      "price": 999999.0,
+      "in_stock": false,
+      "status": "new",
+      "first_seen": "2026-12-10T04:26:25.565079+00:00",
+      "source_id": "69274374",
+      "source": "Funbox"
+    },
+    {
+      "id": "funbox:68740299",
+      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 UX-00 天蠍長矛0-70Z 品紅",
+      "url": "https://shop.funbox.com.tw/products/bbpr08055",
+      "price": 999999.0,
+      "in_stock": false,
+      "status": "new",
+      "first_seen": "2026-12-10T04:26:25.565079+00:00",
+      "source_id": "68740299",
+      "source": "Funbox"
+    },
+    {
+      "id": "funbox:69274377",
+      "title": "【APP兌換】購買票券_戰鬥陀螺 CX-00 龍神勇氣G4-70I",
+      "url": "https://shop.funbox.com.tw/products/bbpr07739",
+      "price": 999999.0,
+      "in_stock": false,
+      "status": "new",
+      "first_seen": "2026-12-10T04:26:25.565079+00:00",
+      "source_id": "69274377",
+      "source": "Funbox"
     },
     {
       "id": "momo_funbox:15883209",
@@ -487,6 +530,29 @@
       "first_seen": "2026-12-07T15:29:57.812402+00:00",
       "source_id": "66047419",
       "source": "Funbox"
+    },
+    {
+      "id": "funbox:50617607",
+      "title": "BEYBLADE X 戰鬥陀螺 UX-09 武士星劍 豪華組",
+      "url": "https://shop.funbox.com.tw/products/bb93953",
+      "price": 650.0,
+      "in_stock": false,
+      "status": "normal",
+      "first_seen": "2026-12-09T13:21:54.677719+00:00",
+      "source_id": "50617607",
+      "source": "Funbox"
+    },
+    {
+      "id": "sensen:beyblade-x-bx-52-luster-dragoon-6-60lc",
+      "title": "10月新品【BEYBLADE X】戰鬥陀螺X BX-52 輝耀龍騎 6-60LC 左旋強攻啟動組",
+      "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-52-luster-dragoon-6-60lc",
+      "price": 495.0,
+      "in_stock": false,
+      "status": "normal",
+      "first_seen": "2026-12-09T13:22:29.911427+00:00",
+      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcyMjU5MzM0LzE3ODk0ODMxMDJfOTZlM2I3MzY2NGM1NzkyMzU5MmEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=6612b52ce2bf2d64",
+      "source_id": "beyblade-x-bx-52-luster-dragoon-6-60lc",
+      "source": "森森文具玩具"
     }
   ]
 }
