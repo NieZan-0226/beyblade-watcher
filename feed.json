@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:07:52.473402+00:00",
+  "updated_at": "2026-12-11T10:07:40.757438+00:00",
   "source": "Funbox + Toys\"R\"Us Taiwan + 誠品線上 + 森森文具玩具 + 孩子玩伴 + MOMO 墊腳石 + MOMO Funbox",
   "count": 44,
   "products": [
@@ -15,6 +15,18 @@
       "availability_text": "",
       "source_id": "15883209",
       "source": "MOMO Funbox"
+    },
+    {
+      "id": "sensen:beyblade-x-bx-52-luster-dragoon-6-60lc",
+      "title": "10月新品【BEYBLADE X】戰鬥陀螺X BX-52 輝耀龍騎 6-60LC 左旋強攻啟動組",
+      "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-52-luster-dragoon-6-60lc",
+      "price": 495.0,
+      "in_stock": true,
+      "status": "restock",
+      "first_seen": "2026-12-09T13:22:29.911427+00:00",
+      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcyMjU5MzM0LzE3ODk0ODMxMDJfOTZlM2I3MzY2NGM1NzkyMzU5MmEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=6612b52ce2bf2d64",
+      "source_id": "beyblade-x-bx-52-luster-dragoon-6-60lc",
+      "source": "森森文具玩具"
     },
     {
       "id": "toysrus:1202166",
@@ -441,18 +453,6 @@
       "first_seen": "2026-11-18T12:18:44.223885+00:00",
       "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzczODI3OTM0LzE3OTQ5Nzc5MjFfZWQ5MTJiYmRlOTkxYzk0YjBiZTAucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=574f4886162a1409",
       "source_id": "beyblade-x-ux-22-vanish-lucifer-ww",
-      "source": "森森文具玩具"
-    },
-    {
-      "id": "sensen:beyblade-x-bx-52-luster-dragoon-6-60lc",
-      "title": "10月新品【BEYBLADE X】戰鬥陀螺X BX-52 輝耀龍騎 6-60LC 左旋強攻啟動組",
-      "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-52-luster-dragoon-6-60lc",
-      "price": 495.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-12-09T13:22:29.911427+00:00",
-      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcyMjU5MzM0LzE3ODk0ODMxMDJfOTZlM2I3MzY2NGM1NzkyMzU5MmEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=6612b52ce2bf2d64",
-      "source_id": "beyblade-x-bx-52-luster-dragoon-6-60lc",
       "source": "森森文具玩具"
     },
     {
