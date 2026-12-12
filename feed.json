@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12T03:11:25.385780+00:00",
+  "updated_at": "2026-12-12T18:05:02.601390+00:00",
   "source": "Funbox + Toys\"R\"Us Taiwan + 誠品線上 + 森森文具玩具 + 孩子玩伴 + MOMO 墊腳石 + MOMO Funbox",
-  "count": 44,
+  "count": 37,
   "products": [
     {
       "id": "momo_funbox:15883209",
@@ -238,18 +238,6 @@
       "source": "森森文具玩具"
     },
     {
-      "id": "sensen:x-hangar-beyblade-x-check-board",
-      "title": "X-HANGAR 戰鬥陀螺X 檢查板｜6格陀螺檢查盤｜比賽檢查／收納展示板｜3色可選",
-      "url": "https://www.sen-sen.com.tw/products/x-hangar-beyblade-x-check-board",
-      "price": 380.0,
-      "in_stock": true,
-      "status": "normal",
-      "first_seen": "2026-10-19T01:45:39.985977+00:00",
-      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcxMDcwOTM1LzE3ODYxOTk0NjdfMjdjMGRmYTg3M2ZhMWQ2MTJhMzMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=670632b029186dc4",
-      "source_id": "x-hangar-beyblade-x-check-board",
-      "source": "森森文具玩具"
-    },
-    {
       "id": "sensen:beyblade-x-ux-21-hells-nether-deck-set",
       "title": "【BEYBLADE X】戰鬥陀螺X UX-21 地獄幽冥套裝",
       "url": "https://www.sen-sen.com.tw/products/beyblade-x-ux-21-hells-nether-deck-set",
@@ -454,72 +442,6 @@
       "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcyMjU5MzM0LzE3ODk0ODMxMDJfOTZlM2I3MzY2NGM1NzkyMzU5MmEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=6612b52ce2bf2d64",
       "source_id": "beyblade-x-bx-52-luster-dragoon-6-60lc",
       "source": "森森文具玩具"
-    },
-    {
-      "id": "funbox:67587462",
-      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 BX-00 限定軸心組 白銀版",
-      "url": "https://shop.funbox.com.tw/products/bbpr08919",
-      "price": 999999.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-12-10T04:26:25.565079+00:00",
-      "source_id": "67587462",
-      "source": "Funbox"
-    },
-    {
-      "id": "funbox:69274375",
-      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 CX-00 海怪扭擺S3-70O 金屬塗裝：藍",
-      "url": "https://shop.funbox.com.tw/products/bbpr07733",
-      "price": 999999.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-12-10T04:26:25.565079+00:00",
-      "source_id": "69274375",
-      "source": "Funbox"
-    },
-    {
-      "id": "funbox:69274376",
-      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 CX-00 雄鹿戰角B2-60D 金屬塗裝：橘",
-      "url": "https://shop.funbox.com.tw/products/bbpr07736",
-      "price": 999999.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-12-10T04:26:25.565079+00:00",
-      "source_id": "69274376",
-      "source": "Funbox"
-    },
-    {
-      "id": "funbox:69274374",
-      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 CX-00 黃蜂要塞R7-60T 金屬塗裝：黃",
-      "url": "https://shop.funbox.com.tw/products/bbpr07730",
-      "price": 999999.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-12-10T04:26:25.565079+00:00",
-      "source_id": "69274374",
-      "source": "Funbox"
-    },
-    {
-      "id": "funbox:68740299",
-      "title": "【APP兌換】BEYBLADE X 戰鬥陀螺 UX-00 天蠍長矛0-70Z 品紅",
-      "url": "https://shop.funbox.com.tw/products/bbpr08055",
-      "price": 999999.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-12-10T04:26:25.565079+00:00",
-      "source_id": "68740299",
-      "source": "Funbox"
-    },
-    {
-      "id": "funbox:69274377",
-      "title": "【APP兌換】購買票券_戰鬥陀螺 CX-00 龍神勇氣G4-70I",
-      "url": "https://shop.funbox.com.tw/products/bbpr07739",
-      "price": 999999.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-12-10T04:26:25.565079+00:00",
-      "source_id": "69274377",
-      "source": "Funbox"
     }
   ]
 }
