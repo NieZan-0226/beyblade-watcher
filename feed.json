@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T02:47:52.951205+00:00",
+  "updated_at": "2026-12-17T09:01:23.206442+00:00",
   "source": "Funbox + Toys\"R\"Us Taiwan + 誠品線上 + 森森文具玩具 + 孩子玩伴 + MOMO 墊腳石 + MOMO Funbox",
-  "count": 39,
+  "count": 37,
   "products": [
     {
       "id": "momo_funbox:15883209",
@@ -442,28 +442,6 @@
       "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcyMjU5MzM0LzE3ODk0ODMxMDJfOTZlM2I3MzY2NGM1NzkyMzU5MmEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=6612b52ce2bf2d64",
       "source_id": "beyblade-x-bx-52-luster-dragoon-6-60lc",
       "source": "森森文具玩具"
-    },
-    {
-      "id": "funbox:61709210",
-      "title": "BEYBLADE X 戰鬥陀螺  CX-11 帝王威能",
-      "url": "https://shop.funbox.com.tw/products/bb09877",
-      "price": 995.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-12-14T10:32:07.796742+00:00",
-      "source_id": "61709210",
-      "source": "Funbox"
-    },
-    {
-      "id": "funbox:50617607",
-      "title": "BEYBLADE X 戰鬥陀螺 UX-09 武士星劍 豪華組",
-      "url": "https://shop.funbox.com.tw/products/bb93953",
-      "price": 650.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-12-14T10:32:07.796742+00:00",
-      "source_id": "50617607",
-      "source": "Funbox"
     }
   ]
 }
