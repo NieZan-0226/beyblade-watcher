@@ -1,17 +1,8 @@
 {
-  "updated_at": "2026-12-18T08:50:25.250053+00:00",
+  "updated_at": "2026-12-18T15:25:09.076406+00:00",
   "source": "Funbox",
   "count": 4,
   "products": [
-    {
-      "id": "52199191",
-      "title": "BEYBLADE X 戰鬥陀螺 UX-11 衝擊龍神 豪華組",
-      "url": "https://shop.funbox.com.tw/products/bb93955",
-      "price": 550.0,
-      "in_stock": true,
-      "status": "new",
-      "first_seen": "2026-12-18T08:50:25.038371+00:00"
-    },
     {
       "id": "69274378",
       "title": "【APP兌換】交換票券_戰鬥陀螺 CX-00 龍神勇氣G4-70I 金屬塗裝：水藍",
@@ -38,6 +29,15 @@
       "in_stock": true,
       "status": "normal",
       "first_seen": "2026-10-22T10:27:58.142281+00:00"
+    },
+    {
+      "id": "52199191",
+      "title": "BEYBLADE X 戰鬥陀螺 UX-11 衝擊龍神 豪華組",
+      "url": "https://shop.funbox.com.tw/products/bb93955",
+      "price": 550.0,
+      "in_stock": false,
+      "status": "normal",
+      "first_seen": "2026-12-18T08:50:25.038371+00:00"
     }
   ]
 }
