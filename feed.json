@@ -1,20 +1,8 @@
 {
-  "updated_at": "2026-12-19T02:36:14.922244+00:00",
+  "updated_at": "2026-12-19T08:28:30.538658+00:00",
   "source": "Funbox + Toys\"R\"Us Taiwan + 誠品線上 + 森森文具玩具 + 孩子玩伴 + MOMO 墊腳石 + MOMO Funbox",
   "count": 38,
   "products": [
-    {
-      "id": "sensen:x-hangar-beyblade-x-check-board",
-      "title": "X-HANGAR 戰鬥陀螺X 檢查板｜6格陀螺檢查盤｜比賽檢查／收納展示板｜3色可選",
-      "url": "https://www.sen-sen.com.tw/products/x-hangar-beyblade-x-check-board",
-      "price": 380.0,
-      "in_stock": true,
-      "status": "new",
-      "first_seen": "2026-12-19T02:29:53.290480+00:00",
-      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcxMDcwOTM1LzE3ODYxOTk0NjdfMjdjMGRmYTg3M2ZhMWQ2MTJhMzMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=670632b029186dc4",
-      "source_id": "x-hangar-beyblade-x-check-board",
-      "source": "森森文具玩具"
-    },
     {
       "id": "momo_funbox:15883209",
       "title": "【TAKARA TOMY】戰鬥陀螺X UX-10 騎士圓甲改造組+CX-19 鱷魚裂甲+UX-03 魔導神杖",
@@ -453,6 +441,18 @@
       "first_seen": "2026-12-18T08:50:25.038371+00:00",
       "source_id": "52199191",
       "source": "Funbox"
+    },
+    {
+      "id": "sensen:x-hangar-beyblade-x-check-board",
+      "title": "X-HANGAR 戰鬥陀螺X 檢查板｜6格陀螺檢查盤｜比賽檢查／收納展示板｜3色可選",
+      "url": "https://www.sen-sen.com.tw/products/x-hangar-beyblade-x-check-board",
+      "price": 380.0,
+      "in_stock": true,
+      "status": "normal",
+      "first_seen": "2026-12-19T02:29:53.290480+00:00",
+      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcxMDcwOTM1LzE3ODYxOTk0NjdfMjdjMGRmYTg3M2ZhMWQ2MTJhMzMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=670632b029186dc4",
+      "source_id": "x-hangar-beyblade-x-check-board",
+      "source": "森森文具玩具"
     }
   ]
 }
