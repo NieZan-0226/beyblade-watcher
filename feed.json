@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T22:59:21.237426+00:00",
+  "updated_at": "2026-12-21T02:00:01.208923+00:00",
   "source": "Funbox + Toys\"R\"Us Taiwan + 誠品線上 + 森森文具玩具 + 孩子玩伴 + MOMO 墊腳石 + MOMO Funbox",
-  "count": 38,
+  "count": 37,
   "products": [
     {
       "id": "momo_funbox:15883209",
@@ -430,17 +430,6 @@
       "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzczODI3OTM0LzE3OTQ5Nzc5MjFfZWQ5MTJiYmRlOTkxYzk0YjBiZTAucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=574f4886162a1409",
       "source_id": "beyblade-x-ux-22-vanish-lucifer-ww",
       "source": "森森文具玩具"
-    },
-    {
-      "id": "funbox:52199191",
-      "title": "BEYBLADE X 戰鬥陀螺 UX-11 衝擊龍神 豪華組",
-      "url": "https://shop.funbox.com.tw/products/bb93955",
-      "price": 550.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-12-18T08:50:25.038371+00:00",
-      "source_id": "52199191",
-      "source": "Funbox"
     },
     {
       "id": "sensen:x-hangar-beyblade-x-check-board",
