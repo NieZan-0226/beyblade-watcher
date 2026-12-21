@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-21T01:53:39.274545+00:00",
+  "updated_at": "2026-12-21T08:32:40.722428+00:00",
   "source": "森森文具玩具",
   "count": 22,
   "products": [
+    {
+      "id": "beyblade-x-ux-00-meteor-dragoon-3-70j-metal-coat-orange-zukan",
+      "title": "12月新品【BEYBLADE X】戰鬥陀螺X UX-00【App・活動限定】隕星龍騎士 Meteor Dragoon 3-70J 金屬塗裝：橘色（圖鑑）",
+      "url": "https://www.sen-sen.com.tw/products/beyblade-x-ux-00-meteor-dragoon-3-70j-metal-coat-orange-zukan",
+      "price": 0.0,
+      "in_stock": false,
+      "status": "new",
+      "first_seen": "2026-12-21T08:32:40.449713+00:00",
+      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzc1MTg1MzM0LzE3OTc4MjY0OTJfMGNiMjBkMDM4ZGIyYmUzODQ0M2MucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=475d7d14e3b9d349"
+    },
+    {
+      "id": "beyblade-x-bx-00-cyclops-eye-7-55fb-metal-coat-green-zukan",
+      "title": "12月新品【BEYBLADE X】戰鬥陀螺X BX-00【App・活動限定】獨眼巨人（暫譯） Cyclops Eye 7-55FB 金屬塗裝：綠色（圖鑑）",
+      "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-00-cyclops-eye-7-55fb-metal-coat-green-zukan",
+      "price": 0.0,
+      "in_stock": false,
+      "status": "new",
+      "first_seen": "2026-12-21T08:32:40.449713+00:00",
+      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzc1MTg1MzMzLzE3OTc4MjY0OTFfYmQxZDNkYmU5OGYyMjg2OGViOTkucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=32940fcdfd38f3b0"
+    },
+    {
+      "id": "beyblade-x-bx-00-string-launcher-white-gold-zukan",
+      "title": "12月新品【BEYBLADE X】戰鬥陀螺X BX-00【App・活動限定】線發射器 白色×金色（圖鑑）",
+      "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-00-string-launcher-white-gold-zukan",
+      "price": 0.0,
+      "in_stock": false,
+      "status": "new",
+      "first_seen": "2026-12-21T08:32:40.449713+00:00",
+      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzc1MTg1MzMyLzE3OTc4MjY0OTFfMmIzZDI2YjZlN2I5OGEwNTkzNmEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=d33f4b9c6da758b9"
+    },
     {
       "id": "beyblade-x-cx-19-random-booster",
       "title": "9月新品【BEYBLADE X】戰鬥陀螺X CX-19 隨機強化組",
@@ -124,26 +154,6 @@
       "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcxMTAwNzU0LzE3ODYyODg4OTNfMjI3NDI0MDMyYjE0ODhiMmZlZGUucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=46486855c6fd8f3a"
     },
     {
-      "id": "beyblade-x-bx-50-random-booster",
-      "title": "戰鬥陀螺X BX-50 隨機強化組",
-      "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-50-random-booster",
-      "price": 350.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-10-19T01:45:39.985977+00:00",
-      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcxMTAwNjgzLzE3ODYyODc0OTJfZWQzZThhOTQ2OWQ1YjY1NGMyMzcucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=164a8c11ca86a237"
-    },
-    {
-      "id": "beyblade-warrior-storage-bag",
-      "title": "陀螺鬥士收納包｜雙層海綿多功能陀螺收納盒｜6格加高海綿｜33×24×10cm",
-      "url": "https://www.sen-sen.com.tw/products/beyblade-warrior-storage-bag",
-      "price": 1499.0,
-      "in_stock": true,
-      "status": "normal",
-      "first_seen": "2026-10-19T01:45:39.985977+00:00",
-      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcxMDcyMzkwLzE3ODYyMDA1NTJfYTdiOTBiZTU3NDRjMDI2NjhkZjgucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=3555834b43c29594"
-    },
-    {
       "id": "beyblade-x-bx-54-siegsuperion-0-70lp",
       "title": "11月新品【BEYBLADE X】戰鬥陀螺X BX-54 凱旋極神 0-70LP",
       "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-54-siegsuperion-0-70lp",
@@ -212,16 +222,6 @@
       "status": "normal",
       "first_seen": "2026-11-18T12:18:44.223885+00:00",
       "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzczODI3OTM0LzE3OTQ5Nzc5MjFfZWQ5MTJiYmRlOTkxYzk0YjBiZTAucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=574f4886162a1409"
-    },
-    {
-      "id": "x-hangar-beyblade-x-check-board",
-      "title": "X-HANGAR 戰鬥陀螺X 檢查板｜6格陀螺檢查盤｜比賽檢查／收納展示板｜3色可選",
-      "url": "https://www.sen-sen.com.tw/products/x-hangar-beyblade-x-check-board",
-      "price": 380.0,
-      "in_stock": true,
-      "status": "normal",
-      "first_seen": "2026-12-19T02:29:53.290480+00:00",
-      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcxMDcwOTM1LzE3ODYxOTk0NjdfMjdjMGRmYTg3M2ZhMWQ2MTJhMzMuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=670632b029186dc4"
     }
   ]
 }
