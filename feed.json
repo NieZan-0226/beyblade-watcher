@@ -1,8 +1,19 @@
 {
-  "updated_at": "2026-12-22T00:44:06.694330+00:00",
+  "updated_at": "2026-12-22T07:10:58.648639+00:00",
   "source": "Funbox + Toys\"R\"Us Taiwan + 誠品線上 + 森森文具玩具 + 孩子玩伴 + MOMO 墊腳石 + MOMO Funbox",
-  "count": 37,
+  "count": 38,
   "products": [
+    {
+      "id": "funbox:41391073",
+      "title": "BEYBLADE X 戰鬥陀螺 BX-10 極限衝擊戰鬥盤",
+      "url": "https://shop.funbox.com.tw/products/bb91059",
+      "price": 850.0,
+      "in_stock": false,
+      "status": "new",
+      "first_seen": "2026-12-22T07:04:04.710746+00:00",
+      "source_id": "41391073",
+      "source": "Funbox"
+    },
     {
       "id": "momo_funbox:15883209",
       "title": "【TAKARA TOMY】戰鬥陀螺X UX-10 騎士圓甲改造組+CX-19 鱷魚裂甲+UX-03 魔導神杖",
