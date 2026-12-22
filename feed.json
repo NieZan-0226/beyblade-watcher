@@ -1,44 +1,8 @@
 {
-  "updated_at": "2026-12-21T18:19:25.365387+00:00",
+  "updated_at": "2026-12-22T00:44:06.694330+00:00",
   "source": "Funbox + Toys\"R\"Us Taiwan + 誠品線上 + 森森文具玩具 + 孩子玩伴 + MOMO 墊腳石 + MOMO Funbox",
   "count": 37,
   "products": [
-    {
-      "id": "sensen:beyblade-x-bx-00-cyclops-eye-7-55fb-metal-coat-green-zukan",
-      "title": "12月新品【BEYBLADE X】戰鬥陀螺X BX-00【App・活動限定】獨眼巨人（暫譯） Cyclops Eye 7-55FB 金屬塗裝：綠色（圖鑑）",
-      "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-00-cyclops-eye-7-55fb-metal-coat-green-zukan",
-      "price": 0.0,
-      "in_stock": false,
-      "status": "new",
-      "first_seen": "2026-12-21T08:32:40.449713+00:00",
-      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzc1MTg1MzMzLzE3OTc4MjY0OTFfYmQxZDNkYmU5OGYyMjg2OGViOTkucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=32940fcdfd38f3b0",
-      "source_id": "beyblade-x-bx-00-cyclops-eye-7-55fb-metal-coat-green-zukan",
-      "source": "森森文具玩具"
-    },
-    {
-      "id": "sensen:beyblade-x-bx-00-string-launcher-white-gold-zukan",
-      "title": "12月新品【BEYBLADE X】戰鬥陀螺X BX-00【App・活動限定】線發射器 白色×金色（圖鑑）",
-      "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-00-string-launcher-white-gold-zukan",
-      "price": 0.0,
-      "in_stock": false,
-      "status": "new",
-      "first_seen": "2026-12-21T08:32:40.449713+00:00",
-      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzc1MTg1MzMyLzE3OTc4MjY0OTFfMmIzZDI2YjZlN2I5OGEwNTkzNmEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=d33f4b9c6da758b9",
-      "source_id": "beyblade-x-bx-00-string-launcher-white-gold-zukan",
-      "source": "森森文具玩具"
-    },
-    {
-      "id": "sensen:beyblade-x-ux-00-meteor-dragoon-3-70j-metal-coat-orange-zukan",
-      "title": "12月新品【BEYBLADE X】戰鬥陀螺X UX-00【App・活動限定】隕星龍騎士 Meteor Dragoon 3-70J 金屬塗裝：橘色（圖鑑）",
-      "url": "https://www.sen-sen.com.tw/products/beyblade-x-ux-00-meteor-dragoon-3-70j-metal-coat-orange-zukan",
-      "price": 0.0,
-      "in_stock": false,
-      "status": "new",
-      "first_seen": "2026-12-21T08:32:40.449713+00:00",
-      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzc1MTg1MzM0LzE3OTc4MjY0OTJfMGNiMjBkMDM4ZGIyYmUzODQ0M2MucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=475d7d14e3b9d349",
-      "source_id": "beyblade-x-ux-00-meteor-dragoon-3-70j-metal-coat-orange-zukan",
-      "source": "森森文具玩具"
-    },
     {
       "id": "momo_funbox:15883209",
       "title": "【TAKARA TOMY】戰鬥陀螺X UX-10 騎士圓甲改造組+CX-19 鱷魚裂甲+UX-03 魔導神杖",
@@ -441,6 +405,42 @@
       "first_seen": "2026-11-18T12:18:44.223885+00:00",
       "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzczODI3OTM0LzE3OTQ5Nzc5MjFfZWQ5MTJiYmRlOTkxYzk0YjBiZTAucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=574f4886162a1409",
       "source_id": "beyblade-x-ux-22-vanish-lucifer-ww",
+      "source": "森森文具玩具"
+    },
+    {
+      "id": "sensen:beyblade-x-bx-00-cyclops-eye-7-55fb-metal-coat-green-zukan",
+      "title": "12月新品【BEYBLADE X】戰鬥陀螺X BX-00【App・活動限定】獨眼巨人（暫譯） Cyclops Eye 7-55FB 金屬塗裝：綠色（圖鑑）",
+      "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-00-cyclops-eye-7-55fb-metal-coat-green-zukan",
+      "price": 0.0,
+      "in_stock": false,
+      "status": "normal",
+      "first_seen": "2026-12-21T08:32:40.449713+00:00",
+      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzc1MTg1MzMzLzE3OTc4MjY0OTFfYmQxZDNkYmU5OGYyMjg2OGViOTkucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=32940fcdfd38f3b0",
+      "source_id": "beyblade-x-bx-00-cyclops-eye-7-55fb-metal-coat-green-zukan",
+      "source": "森森文具玩具"
+    },
+    {
+      "id": "sensen:beyblade-x-bx-00-string-launcher-white-gold-zukan",
+      "title": "12月新品【BEYBLADE X】戰鬥陀螺X BX-00【App・活動限定】線發射器 白色×金色（圖鑑）",
+      "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-00-string-launcher-white-gold-zukan",
+      "price": 0.0,
+      "in_stock": false,
+      "status": "normal",
+      "first_seen": "2026-12-21T08:32:40.449713+00:00",
+      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzc1MTg1MzMyLzE3OTc4MjY0OTFfMmIzZDI2YjZlN2I5OGEwNTkzNmEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=d33f4b9c6da758b9",
+      "source_id": "beyblade-x-bx-00-string-launcher-white-gold-zukan",
+      "source": "森森文具玩具"
+    },
+    {
+      "id": "sensen:beyblade-x-ux-00-meteor-dragoon-3-70j-metal-coat-orange-zukan",
+      "title": "12月新品【BEYBLADE X】戰鬥陀螺X UX-00【App・活動限定】隕星龍騎士 Meteor Dragoon 3-70J 金屬塗裝：橘色（圖鑑）",
+      "url": "https://www.sen-sen.com.tw/products/beyblade-x-ux-00-meteor-dragoon-3-70j-metal-coat-orange-zukan",
+      "price": 0.0,
+      "in_stock": false,
+      "status": "normal",
+      "first_seen": "2026-12-21T08:32:40.449713+00:00",
+      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzc1MTg1MzM0LzE3OTc4MjY0OTJfMGNiMjBkMDM4ZGIyYmUzODQ0M2MucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=475d7d14e3b9d349",
+      "source_id": "beyblade-x-ux-00-meteor-dragoon-3-70j-metal-coat-orange-zukan",
       "source": "森森文具玩具"
     }
   ]
