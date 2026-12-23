@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T07:04:04.842231+00:00",
+  "updated_at": "2026-12-23T06:35:27.880674+00:00",
   "source": "Funbox",
   "count": 4,
   "products": [
@@ -8,8 +8,8 @@
       "title": "BEYBLADE X 戰鬥陀螺 BX-10 極限衝擊戰鬥盤",
       "url": "https://shop.funbox.com.tw/products/bb91059",
       "price": 850.0,
-      "in_stock": false,
-      "status": "new",
+      "in_stock": true,
+      "status": "restock",
       "first_seen": "2026-12-22T07:04:04.710746+00:00"
     },
     {
