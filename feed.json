@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:42:22.293124+00:00",
+  "updated_at": "2026-12-23T14:21:35.181963+00:00",
   "source": "Funbox + Toys\"R\"Us Taiwan + 誠品線上 + 森森文具玩具 + 孩子玩伴 + MOMO 墊腳石 + MOMO Funbox",
   "count": 38,
   "products": [
@@ -15,17 +15,6 @@
       "availability_text": "",
       "source_id": "15883209",
       "source": "MOMO Funbox"
-    },
-    {
-      "id": "funbox:41391073",
-      "title": "BEYBLADE X 戰鬥陀螺 BX-10 極限衝擊戰鬥盤",
-      "url": "https://shop.funbox.com.tw/products/bb91059",
-      "price": 850.0,
-      "in_stock": true,
-      "status": "restock",
-      "first_seen": "2026-12-22T07:04:04.710746+00:00",
-      "source_id": "41391073",
-      "source": "Funbox"
     },
     {
       "id": "toysrus:1202166",
@@ -453,6 +442,17 @@
       "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzc1MTg1MzM0LzE3OTc4MjY0OTJfMGNiMjBkMDM4ZGIyYmUzODQ0M2MucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=475d7d14e3b9d349",
       "source_id": "beyblade-x-ux-00-meteor-dragoon-3-70j-metal-coat-orange-zukan",
       "source": "森森文具玩具"
+    },
+    {
+      "id": "funbox:41391073",
+      "title": "BEYBLADE X 戰鬥陀螺 BX-10 極限衝擊戰鬥盤",
+      "url": "https://shop.funbox.com.tw/products/bb91059",
+      "price": 850.0,
+      "in_stock": true,
+      "status": "normal",
+      "first_seen": "2026-12-22T07:04:04.710746+00:00",
+      "source_id": "41391073",
+      "source": "Funbox"
     }
   ]
 }
