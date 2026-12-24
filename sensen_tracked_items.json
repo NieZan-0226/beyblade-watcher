@@ -198,6 +198,8 @@
     "first_seen": "2026-10-19T01:45:39.985977+00:00"
   },
   "__meta__": {
-    "consecutive_failures": 0
+    "consecutive_failures": 1,
+    "last_failure_at": "2026-12-24T19:12:23.456491+00:00",
+    "last_error": "HTTPSConnectionPool(host='www.sen-sen.com.tw', port=443): Read timed out. (read timeout=25)"
   }
 }
