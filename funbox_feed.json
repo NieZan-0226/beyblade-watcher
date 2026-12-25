@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:27:56.231377+00:00",
+  "updated_at": "2026-12-25T03:18:06.123533+00:00",
   "source": "Funbox",
   "count": 8,
   "products": [
@@ -8,7 +8,7 @@
       "title": "【APP兌換】交換票券_戰鬥陀螺 CX-00 龍神勇氣G4-70I 金屬塗裝：水藍",
       "url": "https://shop.funbox.com.tw/products/bbpr08914",
       "price": 999999.0,
-      "in_stock": true,
+      "in_stock": false,
       "status": "normal",
       "first_seen": "2026-10-01T09:03:24.914558+00:00"
     },
