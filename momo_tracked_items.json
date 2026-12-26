@@ -1,12 +1,12 @@
 {
   "__meta__": {
-    "consecutive_failures": 155,
+    "consecutive_failures": 156,
     "initialized": true,
     "max_pages": 30,
     "keyword_re": "BEYBLADE",
     "fetch_mode": "rendered",
     "source_count": 1,
-    "last_failure_at": "2026-12-26T19:30:23.152136+00:00",
+    "last_failure_at": "2026-12-26T23:00:35.668717+00:00",
     "last_error": "MOMO 頁面載入完成，但找不到商品卡片。"
   }
 }
