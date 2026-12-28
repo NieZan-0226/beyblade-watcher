@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-28T06:48:21.828881+00:00",
+  "updated_at": "2026-12-28T17:23:52.721231+00:00",
   "source": "Funbox + Toys\"R\"Us Taiwan + 誠品線上 + 森森文具玩具 + 孩子玩伴 + MOMO 墊腳石 + MOMO Funbox",
   "count": 42,
   "products": [
+    {
+      "id": "sensen:beyblade-x-bx-52-luster-dragoon-6-60lc",
+      "title": "10月新品【BEYBLADE X】戰鬥陀螺X BX-52 輝耀龍騎 6-60LC 左旋強攻啟動組",
+      "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-52-luster-dragoon-6-60lc",
+      "price": 495.0,
+      "in_stock": true,
+      "status": "new",
+      "first_seen": "2026-12-28T17:17:28.923723+00:00",
+      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcyMjU5MzM0LzE3ODk0ODMxMDJfOTZlM2I3MzY2NGM1NzkyMzU5MmEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=6612b52ce2bf2d64",
+      "source_id": "beyblade-x-bx-52-luster-dragoon-6-60lc",
+      "source": "森森文具玩具"
+    },
     {
       "id": "momo_funbox:15883209",
       "title": "【TAKARA TOMY】戰鬥陀螺X UX-10 騎士圓甲改造組+CX-19 鱷魚裂甲+UX-03 魔導神杖",
@@ -211,18 +223,6 @@
       "first_seen": "2026-10-11T04:40:02.856210+00:00",
       "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcyNzkyMjU4LzE3OTE2OTI3MTZfN2Y2ZWU1YjJhMmVhYWYxOTRiYjgucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=1edf86cf0e145b06",
       "source_id": "x-battle-case-blade-magnetic-beyblade-storage-box-20261011103215",
-      "source": "森森文具玩具"
-    },
-    {
-      "id": "sensen:beyblade-x-bx-00-storm-pegasus-3-70ra",
-      "title": "BEYBLADE X 戰鬥陀螺X BX-00 暴風天馬3-70RA",
-      "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-00-storm-pegasus-3-70ra",
-      "price": 595.0,
-      "in_stock": false,
-      "status": "normal",
-      "first_seen": "2026-10-19T01:45:39.985977+00:00",
-      "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcxMTAwNzU0LzE3ODYyODg4OTNfMjI3NDI0MDMyYjE0ODhiMmZlZGUucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=46486855c6fd8f3a",
-      "source_id": "beyblade-x-bx-00-storm-pegasus-3-70ra",
       "source": "森森文具玩具"
     },
     {

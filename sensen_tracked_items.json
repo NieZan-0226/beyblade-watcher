@@ -125,6 +125,15 @@
     "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcyMjU5ODgyLzE3ODk0ODQyODJfNTFlZDQ2NWNlZjc0ZTllMGEyMDgucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=0810a4af16115690",
     "first_seen": "2026-09-15T15:04:41.668721+00:00"
   },
+  "beyblade-x-bx-52-luster-dragoon-6-60lc": {
+    "key": "beyblade-x-bx-52-luster-dragoon-6-60lc",
+    "title": "10月新品【BEYBLADE X】戰鬥陀螺X BX-52 輝耀龍騎 6-60LC 左旋強攻啟動組",
+    "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-52-luster-dragoon-6-60lc",
+    "price": 495.0,
+    "in_stock": true,
+    "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcyMjU5MzM0LzE3ODk0ODMxMDJfOTZlM2I3MzY2NGM1NzkyMzU5MmEucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=6612b52ce2bf2d64",
+    "first_seen": "2026-12-28T17:17:28.923723+00:00"
+  },
   "xtreme-battle-table-3-0": {
     "key": "xtreme-battle-table-3-0",
     "title": "【2026 G1 賽前必備】極限戰鬥台X 3.0《陀螺對戰台》- 3秒快速收摺",
@@ -188,18 +197,7 @@
     "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcxMTAxMDYxLzE3ODYyODk2OTJfMzliYTliYTNmOTI5ZGU1M2QyYzYucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=906397eceadcad89",
     "first_seen": "2026-10-19T01:45:39.985977+00:00"
   },
-  "beyblade-x-bx-00-storm-pegasus-3-70ra": {
-    "key": "beyblade-x-bx-00-storm-pegasus-3-70ra",
-    "title": "BEYBLADE X 戰鬥陀螺X BX-00 暴風天馬3-70RA",
-    "url": "https://www.sen-sen.com.tw/products/beyblade-x-bx-00-storm-pegasus-3-70ra",
-    "price": 595.0,
-    "in_stock": false,
-    "image": "https://www.sen-sen.com.tw/media/W1siZiIsIjIzNTYzL3Byb2R1Y3RzLzcxMTAwNzU0LzE3ODYyODg4OTNfMjI3NDI0MDMyYjE0ODhiMmZlZGUucG5nIl0sWyJwIiwidGh1bWIiLCI0ODB4NDgwIl1d.png?sha=46486855c6fd8f3a",
-    "first_seen": "2026-10-19T01:45:39.985977+00:00"
-  },
   "__meta__": {
-    "consecutive_failures": 1,
-    "last_failure_at": "2026-12-28T06:40:41.956493+00:00",
-    "last_error": "HTTPSConnectionPool(host='www.sen-sen.com.tw', port=443): Read timed out. (read timeout=25)"
+    "consecutive_failures": 0
   }
 }
