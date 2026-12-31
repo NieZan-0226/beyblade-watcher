@@ -9,8 +9,8 @@
     "first_seen": "2026-07-08T06:16:49.177491+00:00"
   },
   "__meta__": {
-    "consecutive_failures": 320,
-    "last_failure_at": "2026-12-30T23:22:55.798393+00:00",
+    "consecutive_failures": 321,
+    "last_failure_at": "2026-12-31T03:50:06.919949+00:00",
     "last_error": "誠品策展頁沒有找到商品連結，可能版型改變或被導向。"
   }
 }
